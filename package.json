@@ -1,0 +1,13 @@
+{
+  "name": "sekurio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SEKURIO ethical hacking resources marketplace",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "040037e3-09e7-4b36-a2a3-76fb6be14a01",
+      "name": "Elias Sande",
+      "username": "manjeet",
+      "email": "elias@gmail.com",
+      "bio": "",
+      "mpesaPhone": "",
+      "freeUploads": 0,
+      "password": {
+        "salt": "2624d7afb8680deef1462c89b7b4134f",
+        "hash": "799cf2fd88fe92390da6df368fde9873ee53590f573be6ca12e6245ab93febfcb29156aa9f7b7e51205fd8cfa221b0f61557e021d4794f3615e221e8ed2f10d0"
+      },
+      "createdAt": "2026-11-29T11:21:31.352Z"
+    }
+  ],
+  "resources": [],
+  "purchases": []
+}

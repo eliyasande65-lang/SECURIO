@@ -1,0 +1,8 @@
+{
+  "name": "SEKURIO",
+  "short_name": "SEKURIO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080d0c",
+  "theme_color": "#45e0a5"
+}
